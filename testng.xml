@@ -1,0 +1,38 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium Test Suite" verbose="1">
+
+    <!-- Suite-level configuration -->
+    <parameter name="browser" value="chrome"/>
+
+    <!-- Test configuration for login functionality -->
+    <test name="Login Tests" preserve-order="true">
+        <classes>
+            <!-- Include your login test class -->
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <!-- Example configuration for parallel execution -->
+    <!-- Uncomment and modify as needed
+    <test name="Parallel Login Tests" parallel="methods" thread-count="2">
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+    -->
+
+    <!-- Example configuration for grouping tests -->
+    <!-- Uncomment and add groups to your test methods
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+    -->
+
+</suite>
